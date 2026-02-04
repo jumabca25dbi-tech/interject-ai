@@ -1,0 +1,8 @@
+{
+  "name": "SecureAI Interview Pro",
+  "description": "A high-security, AI-driven automated interview system with real-time malpractice detection, admin controls, and automated reporting.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
